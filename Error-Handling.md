@@ -1,0 +1,1 @@
+Inspired by [this](https://youtu.be/uOEDM0c9BNI?t=569&si=ZHZ2Y-AsfXkeugYX) video the class [LittleExceptionHandler](https://github.com/Vikcoc/basic-article-api/blob/main/basic-article-api/ApplicationExceptions/LittleExceptionHandler.cs) allows for the code to be designed as the "happy" path while also providing the ability to customize the messages sent to the user.
