@@ -7,5 +7,5 @@ Performance optimizations are left on the table for a speedy delivery.
 
 It contains 3 main parts:
 1. [Authentication](https://github.com/Vikcoc/basic-article-api/wiki/Authentication)
-2. [Error Handling](ada2)
+2. [Error Handling](https://github.com/Vikcoc/basic-article-api/wiki/Error-Handling)
 3. [Resources](ada3)
